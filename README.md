@@ -5,7 +5,7 @@ TP du module Python pour l'IA - implémentation d'un réseau de neurones de zér
 ## Contenu
 
 - `TP_XOR_NumPy.ipynb` : le notebook avec tout le code (fonctions d'activation, réseau 2→3→1, forward, backprop, entraînement, étude d'influence, dataset bruité, évaluation)
-- `rapport.docx` : le rapport du TP
+- `TP_NumPy_Matplotlib_Fonction_Activation_Mini_Reseau_Neurone_XOR.pdf` : le rapport du TP
 - `info.md` : l'énoncé du TP
 
 ## Comment lancer le notebook
